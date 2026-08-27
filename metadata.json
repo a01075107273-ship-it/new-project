@@ -1,0 +1,6 @@
+{
+  "name": "시약·시료 재고 관리대장",
+  "description": "시약 재고대장 CSV/XLSX를 반입하여 유효기간 만료·임박, 잔량 부족·데이터 오류, 동일 CAS 중복 후보를 자동 판정하는 연구실 재고 관리 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
